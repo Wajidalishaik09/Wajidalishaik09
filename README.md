@@ -19,9 +19,9 @@ Leakage-controlled machine learning study on sector ETF direction, with walk-for
 
 ## Skills
 
-Python, JavaScript, Node.js, LLM evaluation, text classification, AI agents, machine learning evaluation, data analysis
+Python, Prompt Engineering, GenAI, RAG, LangChain, AI agents, LLM evaluation, text classification, machine learning evaluation, data analysis
 
-Currently building deeper skills in RAG, AI agent workflows, APIs and Azure AI.
+Currently building deeper skills in AI agent workflows, APIs and Azure AI.
 
 ## Connect
 
